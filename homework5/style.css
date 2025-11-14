@@ -1,0 +1,40 @@
+
+  body {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-auto-rows: 120px;
+    gap: 12px;
+  }
+
+  .box {
+    background: #ffd54f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 8px;
+  }
+
+  .a { background: #ffe082; }
+  .b { background: #ffca28; }
+  .d { background: #ffb300; }
+
+  .e { background: #ff9800; }
+  .f { background: #ef6c00; grid-column: 1; }
+
+  .c {
+    background: #ffa726;
+    grid-column: 2 / 4; 
+    grid-row: 2;  
+    height: 200;
+    width: 200;
+    display: flex;
+  }
